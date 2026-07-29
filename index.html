@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Forge Fitness | Strength, Coaching & Wellness</title>
+  <meta name="description" content="A premium photo-first gym and fitness coaching concept with programs, classes, memberships and WhatsApp trial booking.">
+  <meta name="keywords" content="gym website, fitness trainer website, yoga studio website, personal training website, AJAYNXT">
+  <meta name="author" content="AJAYNXT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="canonical" href="https://fitness.ajaynxt.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Forge Fitness">
+  <meta property="og:description" content="Strength, coaching and wellness built around consistency.">
+  <meta property="og:url" content="https://fitness.ajaynxt.com/">
+  <meta property="og:image" content="https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://fitness.ajaynxt.com/#website",
+        "url":"https://fitness.ajaynxt.com/",
+        "name":"Forge Fitness",
+        "publisher":{"@id":"https://fitness.ajaynxt.com/#club"}
+      },
+      {
+        "@type":"HealthClub",
+        "@id":"https://fitness.ajaynxt.com/#club",
+        "name":"Forge Fitness",
+        "url":"https://fitness.ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "priceRange":"₹₹",
+        "areaServed":"India"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Forge Fitness home">
+      <span class="brand-mark">F</span>
+      <span><strong>FORGE FITNESS</strong><small>STRENGTH · COACHING · WELLNESS</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#programs">Programs</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#trainers">Coaches</a>
+      <a href="#plans">Plans</a>
+      <a href="#tools">Tools</a>
+      <a href="#trial">Trial</a>
+    </nav>
+    <a class="nav-cta" href="#trial">Book Trial</a>
+  </div>
+</header>
+
+<aside class="customizer">
+  <button class="customizer-toggle" id="customizerToggle">Customize</button>
+  <div class="customizer-panel" id="customizerPanel">
+    <section><h3>Hero Styles</h3><div class="style-list" id="styleList"></div><button class="wide-control" id="lockStyle">Lock Style</button></section>
+    <section>
+      <h3>Color Library</h3>
+      <input id="colorSearch" type="search" placeholder="Search color or enter #HEX">
+      <div class="color-list" id="colorList"></div>
+      <div class="control-grid"><input id="colorPicker" type="color" value="#e75b3b"><button id="lockColor">Lock Color</button></div>
+    </section>
+    <section><h3>Text Library</h3><div class="text-list" id="textList"></div><button class="wide-control" id="lockText">Lock Text</button></section>
+    <section>
+      <h3>Font Library</h3>
+      <input id="fontSearch" type="search" placeholder="Search font">
+      <select id="fontSelect">
+        <option value="Inter, Arial, sans-serif">Inter</option>
+        <option value="Manrope, Arial, sans-serif">Manrope</option>
+        <option value="'Arial Black', Arial, sans-serif">Arial Black</option>
+        <option value="'Trebuchet MS', Arial, sans-serif">Trebuchet</option>
+        <option value="Georgia, serif">Georgia</option>
+      </select>
+      <button class="wide-control" id="lockFont">Lock Font</button>
+    </section>
+    <section class="control-grid"><button id="themeToggle">Light Mode</button><button id="autoToggle">Pause Auto</button></section>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="hero hero-01" id="home">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content shell">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroKicker">Strength · Mobility · Coaching</span>
+        <h1 id="heroTitle">Train With Purpose.</h1>
+        <p id="heroText">Simple coaching, steady progress, stronger habits.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#programs">Explore Programs</a>
+          <a class="button outline" href="#trial">Book a Trial</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-style-bar">
+      <button id="previousStyle" aria-label="Previous hero">‹</button>
+      <div id="styleDots"></div>
+      <button id="nextStyle" aria-label="Next hero">›</button>
+      <span id="styleName">01 · Power Frame</span>
+    </div>
+  </section>
+
+  <section class="quick-strip">
+    <div class="shell"><span>Strength Training</span><span>Personal Coaching</span><span>Yoga & Mobility</span><span>Group Classes</span><span>Trial Session</span></div>
+  </section>
+
+  <section class="section shell" id="programs">
+    <div class="section-heading reveal">
+      <div><span class="eyebrow">Programs</span><h2>Choose the outcome, then the method</h2></div>
+      <p>Short, clear program cards. No hero clutter.</p>
+    </div>
+    <div class="program-grid" id="programGrid"></div>
+  </section>
+
+  <section class="section schedule-section" id="schedule">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Weekly Schedule</span><h2>Plan the week in one glance</h2></div>
+      </div>
+      <div class="schedule-tabs reveal" id="scheduleTabs"></div>
+      <div class="schedule-list reveal" id="scheduleList"></div>
+    </div>
+  </section>
+
+  <section class="section trainers-section" id="trainers">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Coaches</span><h2>Different strengths, one coaching standard</h2></div>
+        <p>Concept profiles only. Replace with verified qualifications.</p>
+      </div>
+      <div class="trainer-grid" id="trainerGrid"></div>
+    </div>
+  </section>
+
+  <section class="section transform-section">
+    <div class="shell transform-grid">
+      <div class="transform-photo reveal"></div>
+      <div class="reveal">
+        <span class="eyebrow">Progress, Not Promises</span>
+        <h2>Track strength, movement and consistency</h2>
+        <p>Use verified client consent and realistic progress notes. Avoid extreme or guaranteed transformation claims.</p>
+        <div class="progress-list"><span>Training consistency</span><span>Strength markers</span><span>Mobility range</span><span>Recovery habits</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section plans-section" id="plans">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Memberships</span><h2>Clear plans, simple limits</h2></div>
+      </div>
+      <div class="plan-grid" id="planGrid"></div>
+      <p class="plan-note">Illustrative pricing only. Replace fees, taxes, access rules and cancellation terms with verified business information.</p>
+    </div>
+  </section>
+
+  <section class="section tools-section" id="tools">
+    <div class="shell tools-grid">
+      <div class="reveal">
+        <span class="eyebrow">Fitness Tools</span>
+        <h2>Useful estimates, clearly labelled</h2>
+        <p>BMI and calorie estimates are general educational tools, not medical advice.</p>
+        <div class="tool-tabs" id="toolTabs"></div>
+      </div>
+      <div class="tool-card reveal" id="toolCard"></div>
+    </div>
+  </section>
+
+  <section class="section trial-section" id="trial">
+    <div class="shell trial-grid">
+      <div class="reveal">
+        <span class="eyebrow">Book a Trial</span>
+        <h2>Start with a short conversation</h2>
+        <p>The form opens WhatsApp with goal, timing and experience already organised.</p>
+      </div>
+      <form class="trial-form reveal" id="trialForm">
+        <label>Full Name<input name="name" required></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Main Goal<select name="goal"><option>Strength</option><option>Fat Loss</option><option>Mobility</option><option>General Fitness</option><option>Yoga</option></select></label>
+        <label>Experience<select name="experience"><option>Beginner</option><option>Some Experience</option><option>Regular Training</option></select></label>
+        <label>Preferred Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+        <label>Program<select name="program"><option>Personal Training</option><option>Group Strength</option><option>Yoga & Mobility</option><option>Open Gym</option></select></label>
+        <label class="full">Notes<textarea name="notes" rows="4" placeholder="Injuries, schedule limits or anything important"></textarea></label>
+        <button class="button primary full" type="submit">Book Trial on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section faq-section">
+    <div class="shell faq-grid">
+      <div class="reveal"><span class="eyebrow">Frequently Asked</span><h2>Before the first session</h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Do beginners need prior experience?</summary><p>No. A real studio should assess current ability and adjust training safely.</p></details>
+        <details><summary>Are results guaranteed?</summary><p>No. Progress varies by consistency, recovery, nutrition, health status and coaching fit.</p></details>
+        <details><summary>Is nutrition advice included?</summary><p>Only qualified professionals should provide medical nutrition guidance. General habit support should be described accurately.</p></details>
+        <details><summary>Are the coaches and prices real?</summary><p>No. This is a portfolio concept. Replace every profile, qualification, schedule and price with verified information.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Built by AJAYNXT</span>
+        <h2>Turn fitness interest into trial bookings</h2>
+        <p>Photo-first design with compact programs, schedule and WhatsApp lead flow.</p>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Gym / Studio<input name="business"></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Business Type<select name="type"><option>Gym</option><option>Personal Trainer</option><option>Yoga Studio</option><option>Wellness Studio</option></select></label>
+        <label class="full">Requirement<textarea name="message" rows="5"></textarea></label>
+        <button class="button primary full" type="submit">Send Website Enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <div><a class="brand" href="#home"><span class="brand-mark">F</span><span><strong>FORGE FITNESS</strong><small>STRENGTH · COACHING · WELLNESS</small></span></a><p>Photo-first fitness website concept by AJAYNXT.</p></div>
+    <div><strong>Explore</strong><a href="#programs">Programs</a><a href="#schedule">Schedule</a><a href="#trial">Trial</a></div>
+    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+  </div>
+  <div class="shell footer-bottom">Concept content only. Replace prices, trainers, schedules and health claims with verified information.</div>
+</footer>
+
+<div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="#schedule">Classes</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#trial">Trial</a></div>
+
+<script src="script.js"></script>
+</body>
+</html>

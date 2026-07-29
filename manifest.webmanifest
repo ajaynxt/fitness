@@ -1,0 +1,9 @@
+{
+  "name": "Forge Fitness",
+  "short_name": "Forge",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#e75b3b",
+  "description": "Gym, coaching and wellness studio concept."
+}
