@@ -3,46 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Forge Fitness | Strength, Coaching & Wellness</title>
-  <meta name="description" content="A premium photo-first gym and fitness coaching concept with programs, classes, memberships and WhatsApp trial booking.">
+  <title>Forge Fitness | Fictional Gym Website Concept by AJAYNXT</title>
+  <meta name="description" content="Forge Fitness is a fictional gym, fitness coaching and wellness website concept designed and developed by AJAYNXT. Not a real gym, fitness studio, trainer, health club or trial-booking service. Official AJAYNXT contact: +91 99295 62585, Instagram @ajay_nxt_.">
   <meta name="keywords" content="gym website, fitness trainer website, yoga studio website, personal training website, AJAYNXT">
-  <meta name="author" content="AJAYNXT">
-  <meta name="robots" content="index, follow">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0b0d10">
   <link rel="canonical" href="https://fitness.ajaynxt.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Forge Fitness">
-  <meta property="og:description" content="Strength, coaching and wellness built around consistency.">
+  <meta property="og:title" content="Forge Fitness | Fictional Gym Website Concept by AJAYNXT">
+  <meta property="og:description" content="A fictional gym, coaching, membership and trial-booking website concept created by AJAYNXT.">
   <meta property="og:url" content="https://fitness.ajaynxt.com/">
+  <meta property="og:site_name" content="AJAYNXT · Forge Fitness Demo">
   <meta property="og:image" content="https://images.pexels.com/photos/1552252/pexels-photo-1552252.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Forge Fitness | AJAYNXT Gym Demo">
+  <meta name="twitter:description" content="A fictional gym, wellness and fitness coaching website concept designed by AJAYNXT.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@graph":[
-      {
-        "@type":"WebSite",
-        "@id":"https://fitness.ajaynxt.com/#website",
-        "url":"https://fitness.ajaynxt.com/",
-        "name":"Forge Fitness",
-        "publisher":{"@id":"https://fitness.ajaynxt.com/#club"}
-      },
-      {
-        "@type":"HealthClub",
-        "@id":"https://fitness.ajaynxt.com/#club",
-        "name":"Forge Fitness",
-        "url":"https://fitness.ajaynxt.com/",
-        "telephone":"+91-99295-62585",
-        "priceRange":"₹₹",
-        "areaServed":"India"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ajaynxt.com/#organization",
+      "name": "AJAYNXT",
+      "alternateName": "AJAY NXT",
+      "url": "https://ajaynxt.com/",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "founder": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ajaynxt.com/#ajay-saini",
+      "name": "Ajay Saini",
+      "url": "https://ajaynxt.com/",
+      "jobTitle": "Website Designer and Developer",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "worksFor": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fitness.ajaynxt.com/#website",
+      "url": "https://fitness.ajaynxt.com/",
+      "name": "Forge Fitness",
+      "description": "A fictional gym and fitness website portfolio concept created by AJAYNXT.",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://fitness.ajaynxt.com/#creativework",
+      "name": "Forge Fitness Website Concept",
+      "url": "https://fitness.ajaynxt.com/",
+      "description": "A fictional gym, personal training, classes, memberships, fitness tools and trial-booking website concept designed and developed by AJAYNXT for portfolio demonstration.",
+      "genre": "Fitness and gym web design",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    }
+  ]
+}
   </script>
+
+  <style id="ajaynxt-fitness-demo-styles">
+    .ajaynxt-demo-notice{
+      position:fixed;
+      inset:0 0 auto 0;
+      z-index:10000;
+      min-height:34px;
+      padding:8px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      background:rgba(10,12,15,.97);
+      border-bottom:1px solid rgba(231,91,59,.42);
+      color:rgba(255,255,255,.75);
+      font-family:Inter,Arial,sans-serif;
+      font-size:10px;
+      font-weight:600;
+      letter-spacing:.11em;
+      text-align:center;
+      text-transform:uppercase;
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+    }
+    .ajaynxt-demo-notice a{
+      color:var(--accent,#e75b3b);
+      font-weight:900;
+      text-decoration:none;
+      letter-spacing:.14em;
+    }
+    .ajaynxt-demo-notice a:hover{color:#fff}
+    .ajaynxt-demo-notice i{
+      width:3px;
+      height:3px;
+      flex:0 0 auto;
+      border-radius:50%;
+      background:var(--accent,#e75b3b);
+    }
+    .ajaynxt-demo-notice strong{
+      color:rgba(255,255,255,.95);
+      font-size:9px;
+      font-weight:600;
+    }
+    body{padding-top:34px}
+    .site-header{top:34px!important}
+    .demo-identity-note{
+      margin-top:18px;
+      padding:13px 15px;
+      border-left:3px solid var(--accent,#e75b3b);
+      border-radius:0 12px 12px 0;
+      background:rgba(231,91,59,.09);
+      color:inherit;
+      font-size:12px;
+      line-height:1.6;
+    }
+    .official-ajaynxt-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+      margin-top:20px;
+    }
+    .official-ajaynxt-links a{
+      display:inline-flex;
+      align-items:center;
+      min-height:40px;
+      padding:9px 13px;
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:999px;
+      color:inherit;
+      text-decoration:none;
+      font-size:11px;
+      font-weight:800;
+    }
+    .official-ajaynxt-links a:hover{
+      border-color:var(--accent,#e75b3b);
+      color:var(--accent,#e75b3b);
+    }
+    @media(max-width:700px){
+      .ajaynxt-demo-notice{
+        min-height:42px;
+        padding:7px 10px;
+        gap:5px;
+        flex-wrap:wrap;
+        line-height:1.35;
+        font-size:8px;
+        letter-spacing:.08em;
+      }
+      .ajaynxt-demo-notice strong{
+        width:100%;
+        font-size:7px;
+      }
+      .ajaynxt-demo-notice i{display:none}
+      body{padding-top:42px}
+      .site-header{top:42px!important}
+    }
+  </style>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+
+<div class="ajaynxt-demo-notice" role="note" aria-label="Demo website notice">
+  <span>This is a demo website concept by</span>
+  <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT</a>
+  <i aria-hidden="true"></i>
+  <strong>Not a real gym, fitness studio, trainer, health club or trial-booking service</strong>
+</div>
+
 
 <header class="site-header">
   <div class="shell nav">
@@ -59,7 +209,7 @@
       <a href="#tools">Tools</a>
       <a href="#trial">Trial</a>
     </nav>
-    <a class="nav-cta" href="#trial">Book Trial</a>
+    <a class="nav-cta" href="#trial">Open Demo Trial Form</a>
   </div>
 </header>
 
@@ -194,7 +344,7 @@
         <label>Preferred Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
         <label>Program<select name="program"><option>Personal Training</option><option>Group Strength</option><option>Yoga & Mobility</option><option>Open Gym</option></select></label>
         <label class="full">Notes<textarea name="notes" rows="4" placeholder="Injuries, schedule limits or anything important"></textarea></label>
-        <button class="button primary full" type="submit">Book Trial on WhatsApp</button>
+        <button class="button primary full" type="submit">Send Demo Trial Enquiry</button>
       </form>
     </div>
   </section>
@@ -217,6 +367,16 @@
         <span class="eyebrow">Built by AJAYNXT</span>
         <h2>Turn fitness interest into trial bookings</h2>
         <p>Photo-first design with compact programs, schedule and WhatsApp lead flow.</p>
+        <div class="demo-identity-note">
+          <strong>Demo notice:</strong> Forge Fitness is a fictional portfolio concept. It is not a real gym, fitness studio, trainer, yoga centre, wellness business or live trial-booking service.
+        </div>
+        <div class="official-ajaynxt-links" aria-label="Official AJAYNXT contact details">
+          <a href="tel:+919929562585">Call · +91 99295 62585</a>
+          <a href="https://wa.me/919929562585" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:ajayx3neha@gmail.com">Email</a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">Instagram · @ajay_nxt_</a>
+        </div>
+
       </div>
       <form class="contact-form reveal" id="contactForm">
         <label>Name<input name="name" required></label>
@@ -234,9 +394,14 @@
   <div class="shell footer-grid">
     <div><a class="brand" href="#home"><span class="brand-mark">F</span><span><strong>FORGE FITNESS</strong><small>STRENGTH · COACHING · WELLNESS</small></span></a><p>Photo-first fitness website concept by AJAYNXT.</p></div>
     <div><strong>Explore</strong><a href="#programs">Programs</a><a href="#schedule">Schedule</a><a href="#trial">Trial</a></div>
-    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+    <div><strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">@ajay_nxt_</a>
+    </div>
   </div>
-  <div class="shell footer-bottom">Concept content only. Replace prices, trainers, schedules and health claims with verified information.</div>
+  <div class="shell footer-bottom">Fictional concept website only. Not a real gym or trial-booking service. Replace prices, trainers, schedules and health claims with verified client information before commercial use.</div>
 </footer>
 
 <div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="#schedule">Classes</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#trial">Trial</a></div>
